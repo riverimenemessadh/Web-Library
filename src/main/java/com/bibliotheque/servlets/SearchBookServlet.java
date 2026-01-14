@@ -33,7 +33,7 @@ public class SearchBookServlet extends HttpServlet {
         out.println("</head>");
         out.println("<body>");
         out.println("<div class='container'>");
-        out.println("<h1>🔍 Search Results</h1>");
+        out.println("<h1>Search Results</h1>");
         
         
         if (searchQuery == null || searchQuery.trim().isEmpty()) {

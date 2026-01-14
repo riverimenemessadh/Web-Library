@@ -19,7 +19,6 @@
   </properties>
 
   <dependencies>
-    <!-- jakarta servlet API -->
     <dependency>
       <groupId>jakarta.servlet</groupId>
       <artifactId>jakarta.servlet-api</artifactId>
@@ -42,7 +41,6 @@
         </configuration>
       </plugin>
 
-      <!-- maven WAR plugin -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-war-plugin</artifactId>
