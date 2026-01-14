@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add a New Book</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Add a New Book</h1>
+
+        <form action="AddBookServlet" method="post">
+            <div class="form-group">
+                <label for="title">Book Title:</label>
+                <input type="text" id="title" name="title" placeholder="Enter book title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="author">Author:</label>
+                <input type="text" id="author" name="author" placeholder="Enter author name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="year">Publication Year:</label>
+                <input type="number" id="year" name="year" placeholder="Enter year (e.g., 2026)" min="1000" max="2100"
+                    required>
+            </div>
+
+            <button type="submit" class="btn btn-submit">Add Book</button>
+        </form>
+
+        <div style="margin-top: 30px;">
+            <a href="index.html" class="btn"> Back to Home</a>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search for a Book</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1> Search for a Book</h1>
+
+        <form action="SearchBookServlet" method="get">
+            <div class="form-group">
+                <label for="query">Enter Book Title:</label>
+                <input type="text" id="query" name="query" placeholder="Enter the book title to search" required>
+            </div>
+
+            <button type="submit" class="btn">Search</button>
+        </form>
+
+        <div style="margin-top: 30px;">
+            <a href="ListBookServlet" class="btn">View All Books</a>
+            <a href="index.html" class="btn"> Back to Home</a>
+        </div>
+    </div>
+</body>
+
+</html>
